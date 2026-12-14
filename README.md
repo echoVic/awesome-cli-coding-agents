@@ -337,6 +337,8 @@ Tools for running and managing multiple agent sessions side-by-side. Sorted by G
 
 - **[iris](https://github.com/itzenata/iris-tui)** `⭐ 5` — Live TUI supervisor for every active Claude Code session: status, tokens, estimated cost, and one-pane approval of pending tool calls via a PreToolUse hook. Rust, MIT.
 
+- **[Mira Terminal](https://github.com/mira-foundry/mira-terminal)** `⭐ 4` — Open-source desktop terminal for CLI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot, Grok): tabs and split panes, a live architecture diagram of the project, a task board the agents share, and a second agent in a project gets its own copy of it. [mira-terminal.com](https://www.mira-terminal.com)
+
 - **[construct](https://github.com/construct-worlds/construct)** `⭐ 3` — Terminal-native agentic development environment: fleet TUI for coding agent CLIs (Codex, Claude Code, Antigravity, Grok) with fork/merge, collaborative Program Markdown orchestration, generative widgets, agent-to-agent orchestration. Single Rust binary.
 
 - **[Agent CLI Menu](https://github.com/roypadina/AgentCliMenu)** `⭐ 1` — macOS TUI and menu-bar app to start or resume Claude Code and Codex sessions; frecency project launcher plus full-transcript fuzzy search across past sessions, with a working-directory confidence gate. MIT.
